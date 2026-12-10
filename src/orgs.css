@@ -1,0 +1,102 @@
+/* ── Organizations: workspace switcher, role pills, org pages, invite page, toast ── */
+
+/* role pills */
+.role-pill {
+  display: inline-flex; align-items: center; gap: 4px; margin-left: 6px;
+  padding: 2px 8px; border-radius: 99px; font-size: .64rem; font-weight: 600; letter-spacing: .02em;
+  white-space: nowrap; vertical-align: middle; border: 1px solid var(--border); color: var(--text-soft);
+  background: rgba(255,255,255,.03);
+}
+.role-owner { color: var(--amber); border-color: rgba(244,189,107,.34); background: rgba(244,189,107,.08); }
+.role-admin { color: var(--secondary); border-color: rgba(167,139,250,.34); background: rgba(167,139,250,.08); }
+.role-member { color: var(--primary); border-color: rgba(103,232,210,.3); background: rgba(103,232,210,.07); }
+.role-viewer { color: var(--text-muted); }
+
+/* switcher */
+.ws-avatar-org { background: linear-gradient(135deg, #7c9cff, var(--secondary, #a78bfa)); }
+.ws-menu-label { margin: 6px 8px 4px; font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-muted); }
+.ws-dropdown { max-height: min(70vh, 520px); overflow-y: auto; }
+.ws-option { gap: 9px; }
+.ws-option .role-pill { margin-left: auto; }
+.ws-option-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
+.ws-option-text b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text); font-weight: 600; }
+.ws-option-text small { color: var(--text-muted); font-size: .66rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ws-option.is-current { background: rgba(103,232,210,.07); }
+.ws-check { flex-shrink: 0; color: var(--primary); }
+.ws-option .role-pill + .ws-check { margin-left: 4px; }
+.ws-option:not(:has(.role-pill)) .ws-check { margin-left: auto; }
+.breadcrumb .role-pill { margin-left: 8px; }
+
+/* view-only banner + toast */
+.ws-readonly-note {
+  margin: 0 0 14px; padding: 9px 14px; border-radius: var(--radius-sm, 10px); font-size: .8rem;
+  color: var(--text-soft); border: 1px solid rgba(167,139,250,.24); background: rgba(167,139,250,.07);
+}
+.nx-toast {
+  position: fixed; z-index: 90; left: 50%; bottom: 26px; transform: translateX(-50%);
+  max-width: min(92vw, 460px); padding: 11px 18px; border-radius: 12px; font-size: .84rem; color: var(--text);
+  background: linear-gradient(160deg, rgba(40,16,24,.95), rgba(14,10,22,.95));
+  border: 1px solid rgba(248,113,113,.35); box-shadow: 0 18px 48px rgba(0,0,0,.5);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  animation: nx-menu-in .16s cubic-bezier(.2,.8,.2,1) both;
+}
+
+/* org pages */
+.org-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); margin-bottom: 18px; }
+.org-card { display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: var(--radius, 16px); }
+.org-card.is-current { border-color: var(--border-strong); box-shadow: 0 0 0 1px rgba(103,232,210,.16) inset, var(--shadow); }
+.org-card-head { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.org-card-head > div { min-width: 0; flex: 1; }
+.org-card-head h3 { margin: 0; font-size: .95rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.org-card-head small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.org-card-foot { margin-top: auto; display: flex; justify-content: flex-end; }
+.org-current { display: inline-flex; align-items: center; gap: 5px; font-size: .75rem; color: var(--primary); }
+.org-subhead { margin: 26px 0 10px; font-size: .95rem; }
+.member-cell { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+.member-cell > span:last-child { display: flex; flex-direction: column; min-width: 0; }
+.member-cell small { font-size: .7rem; }
+.row-inline-actions { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.table-action.danger { color: #fca5a5; }
+.select-btn.small { padding: 5px 8px; font-size: .78rem; }
+.demo-link { display: grid; gap: 6px; padding: 12px 14px; margin: 0 0 14px; border-radius: 12px; }
+.demo-link code { font-size: .74rem; word-break: break-all; color: var(--primary); }
+.demo-link .table-action { justify-self: start; }
+.org-form { display: grid; gap: 12px; padding: 18px; border-radius: var(--radius, 16px); margin-bottom: 12px; }
+.org-form label { display: grid; gap: 6px; font-size: .8rem; color: var(--text-soft); }
+.org-form-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.org-zone { padding: 16px 18px; border-radius: var(--radius, 16px); margin-top: 14px; }
+.org-zone h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 4px; font-size: .92rem; }
+.org-zone-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+.org-zone-row .form-input, .org-zone-row .select-btn { flex: 1 1 220px; max-width: 360px; }
+.org-danger { border-color: rgba(248,113,113,.28); }
+.org-danger h3 { color: #fca5a5; }
+.btn-danger {
+  display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 10px; cursor: pointer;
+  font: inherit; font-size: .82rem; font-weight: 600; color: #fff;
+  background: linear-gradient(135deg, #ef4444, #be185d); border: 1px solid rgba(248,113,113,.5);
+}
+.btn-danger:disabled { opacity: .45; cursor: not-allowed; }
+.settings-fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.settings-fieldset:disabled { opacity: .7; }
+
+/* invite page */
+.invite-page { display: grid; place-items: center; min-height: 62vh; padding: 40px 16px; }
+.invite-card {
+  width: min(100%, 480px); display: grid; gap: 12px; justify-items: start;
+  padding: 30px 28px; border-radius: var(--radius-lg, 22px);
+}
+.invite-card h1 { margin: 0; font-size: clamp(1.4rem, 3vw, 1.9rem); }
+.invite-card p { margin: 0; }
+.invite-icon {
+  display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; color: #03111a;
+  background: linear-gradient(135deg, var(--primary, #67e8d2), var(--secondary, #a78bfa));
+}
+.invite-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+
+@media (max-width: 640px) {
+  .org-zone-row .form-input, .org-zone-row .select-btn { max-width: none; }
+  .nx-toast { bottom: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nx-toast { animation: none; }
+}

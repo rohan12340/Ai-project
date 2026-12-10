@@ -1,0 +1,47 @@
+{
+  "name": "ai-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "deploy": "vite build && cd infra && npx cdk deploy",
+    "test:unit": "node --test \"scripts/unit/**/*.test.mjs\"",
+    "test:smoke": "node scripts/smoke/run.mjs",
+    "check:bundle": "node scripts/check-bundle.mjs",
+    "release:backup": "node scripts/release/backup.mjs",
+    "release:gates": "node scripts/release/gates.mjs",
+    "release:live-check": "node scripts/release/live-check.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.1170.0",
+    "@aws-sdk/client-cloudwatch": "^3.1170.0",
+    "@aws-sdk/client-dynamodb": "^3.1170.0",
+    "@aws-sdk/client-lambda": "^3.1170.0",
+    "@aws-sdk/client-secrets-manager": "^3.1170.0",
+    "@aws-sdk/lib-dynamodb": "^3.1170.0",
+    "bcryptjs": "^3.0.3",
+    "docx": "^9.16.2",
+    "exceljs": "^4.4.0",
+    "framer-motion": "^13.1.1",
+    "lucide-react": "^1.39.0",
+    "nodemailer": "^10.6.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.3",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@vitejs/plugin-react": "^6.1.0",
+    "esbuild": "^0.28.2",
+    "fast-check": "^4.10.3",
+    "oxlint": "^1.79.0",
+    "playwright-core": "^1.65.1",
+    "vite": "^8.2.2"
+  }
+}

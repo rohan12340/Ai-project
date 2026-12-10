@@ -1,0 +1,567 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Move the JSON-schema validator from `api/_tools.js` to `api/_schema.js` and re-import it in `_tools.js`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886116299
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886135063
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886206495
+      }
+    ],
+    "1.2 Create `api/_workflowGraph.js` with `NODE_TYPES`, `WF_LIMITS`, `normalizeWorkflow`, `removeNode`, `validateGraph`, `topoOrder`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886116361
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886214200
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886304806
+      }
+    ],
+    "1.3 Add `planExecution` and `renderTemplate` to `api/_workflowGraph.js`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886116601
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886312987
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886443664
+      }
+    ],
+    "2.1 Create `api/_workflow_routes.js` with list, create, get, update (PUT), delete routes and register them in `api/_routes.js`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886116656
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886313917
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886444397
+      }
+    ],
+    "2.2 Write integration tests for CRUD, validation, isolation and roles in `scripts/unit/workflows.test.mjs`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886116720
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886453064
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886578564
+      }
+    ],
+    "3.1 Create `api/_workflowEngine.js` with `enqueueExecution` and `executeWorkflow`, and add the `workflow-run` event kind to `api/worker.js`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886116784
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886453778
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886579726
+      }
+    ],
+    "3.2 Implement node handlers: condition, run_agent, create_task, update_task, create_report, notify": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886116843
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886585800
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886716602
+      }
+    ],
+    "3.3 Add `fireWorkflows` and call it from the task create and task done routes; add the \"workflow\" loop guard to `fireRules`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886116906
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886726211
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886826770
+      }
+    ],
+    "3.4 Add `POST /api/workflows/:id/run` and the executions list and detail routes": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886116968
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886727229
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886827785
+      }
+    ],
+    "3.8 Write integration tests for triggers, loop guard, run now, disabled workflows, role re-check, time limit, run_agent, notify and activity": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117030
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886834086
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887017387
+      }
+    ],
+    "4. Checkpoint: backend": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117091
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887024722
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887079838
+      }
+    ],
+    "5.1 Create `src/pages/dashboard/WorkflowsTab.jsx` and add it as a lazy-loaded tab on `ProjectDetailPage`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117141
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887091399
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887327666
+      }
+    ],
+    "5.2 Create `src/pages/dashboard/WorkflowCanvas.jsx` with node palette, drag to add, drag to connect, pan and zoom, delete": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117188
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887339644
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887531870
+      }
+    ],
+    "5.3 Add the node settings panel, live validation highlighting and save": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117242
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887541942
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887669891
+      }
+    ],
+    "5.4 Add the executions panel with per-Node status colors, Node output view and 4 s polling while running": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117298
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887678540
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887817437
+      }
+    ],
+    "5.5 Add `src/workflows.css` using the existing depth and 3D design tokens": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117346
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887092017
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887328173
+      }
+    ],
+    "6.1 Create `src/three/workflowGraph3d.js`: Node cards, tube Edges with animated flow, status colors, click to select": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117401
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887093136
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887329699
+      }
+    ],
+    "6.2 Render it through `View3D` with the 2D canvas as fallback, and add the 2D/3D toggle to `WorkflowsTab.jsx`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117455
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887818090
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887915633
+      }
+    ],
+    "6.3 Add a \"Workflows\" step to `Workflow3DPanel.jsx`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117502
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887340064
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887533189
+      }
+    ],
+    "6.4 Add the futuristic 2D canvas effects: glass Node cards with type-color glow, parallax dot grid, gradient Edges, glowing connection preview with handle highlight, add-Node spring animation": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117557
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887924013
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888033147
+      }
+    ],
+    "6.5 Add the live execution effects: single-canvas flow particles on active Edges, running pulse ring, success burst and failure shake": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117605
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888046044
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888335392
+      }
+    ],
+    "6.6 Add the minimap panel with viewport rectangle and click to jump": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117653
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888045401
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888172852
+      }
+    ],
+    "6.7 Add 3D effects in `workflowGraph3d.js`: bloom glow, flowing light on Edge tubes, slow auto-orbit that pauses while the user orbits": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117708
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887924731
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888034866
+      }
+    ],
+    "6.8 Turn every motion effect off under reduced motion, keeping static glows, and add example tests for the switch": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117765
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888518073
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888698385
+      }
+    ],
+    "6.9 Run `npm run build` and `npm run check:bundle`; confirm the editor and 3D scene are separate chunks": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117813
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796889117023
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796889166876
+      }
+    ],
+    "6.11 Add the Neon, Aurora and Solar color themes as CSS variables with a toolbar picker saved in `localStorage`, and make the 3D scene read them": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117861
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888343011
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888508180
+      }
+    ],
+    "6.12 Add the aurora background, Node tilt and sheen, running scan line, success confetti, failure flash and glitch, and delete dissolve": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117910
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888708693
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888904262
+      }
+    ],
+    "6.13 Create `src/lib/workflowSound.js` with the place, connect, remove, saved, start, tick, success and failure sounds, the 80 ms priority queue and silent failure when audio is blocked": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886117970
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888344643
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888508397
+      }
+    ],
+    "6.14 Play the sounds from the editor and execution polling, and add the sound on/off button to the toolbar": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886118032
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796888904447
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796889009612
+      }
+    ],
+    "6.15 Add example tests for theme switching, reduced motion for Requirement 9 effects, and the sound module with a fake `AudioContext`": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886118098
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796889019027
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796889108762
+      }
+    ],
+    "7. Final checkpoint": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886118228
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796889177143
+      },
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796891923936
+      }
+    ],
+    "1. Shared graph module": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886443725
+      }
+    ],
+    "2. Workflow API": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796886578678
+      }
+    ],
+    "3. Workflow engine": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887017453
+      }
+    ],
+    "5. 2D workflow editor": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796887817631
+      }
+    ],
+    "6. 3D workflow view": [
+      {
+        "executionId": "b204dee3-1892-4fab-8f1a-9c17dd4a4ff8",
+        "chatSessionId": "sess_82970a53-e8b0-47d2-bbbb-f5d4d58869cf",
+        "timestamp": 1796889166964
+      }
+    ]
+  }
+}

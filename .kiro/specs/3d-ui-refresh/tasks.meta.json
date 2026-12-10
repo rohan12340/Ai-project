@@ -1,0 +1,1165 @@
+{
+  "pbtResults": {
+    "2.8 Write property test for the budget check": {
+      "status": "passed",
+      "lastRunTimestamp": 1795087473516
+    },
+    "2.6 Write property test for shell quoting": {
+      "status": "passed",
+      "lastRunTimestamp": 1795087765821
+    }
+  },
+  "executionHistory": {
+    "1.1 Write the backup helper libraries in `scripts/release/lib/` (Node built-ins only)": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998109414
+      },
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998166332
+      }
+    ],
+    "1.2 Write `scripts/release/backup.mjs` and `scripts/release/verify-backup.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998109653
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083989976
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795084647277
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795086026835
+      }
+    ],
+    "1.3 Run the backup and verify it; stop if the live entry names differ": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998110102
+      }
+    ],
+    "2.1 Install the new packages and add the npm scripts": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998110326
+      }
+    ],
+    "2.2 Add the bundle report plugin and the dev-server ignores to `vite.config.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998110472
+      }
+    ],
+    "2.3 Write the bundle budget check": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998110632
+      }
+    ],
+    "2.4 Write property test for the backup manifest": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998110757
+      }
+    ],
+    "2.5 Write property test for entry asset parsing": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998110926
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083991067
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087188117
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087835539
+      }
+    ],
+    "2.6 Write property test for shell quoting": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998111067
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083991170
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087188289
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087836821
+      }
+    ],
+    "2.7 Write unit tests for the rendered `ROLLBACK.md`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998111207
+      }
+    ],
+    "2.8 Write property test for the budget check": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998111347
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083991414
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087190070
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087839417
+      }
+    ],
+    "3.1 Create `src/depth.css` and import it in `src/main.jsx` after `./dynamic.css`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998111476
+      }
+    ],
+    "3.2 Apply the contrast fix in `src/index.css`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998111616
+      }
+    ],
+    "3.3 Create `src/motion/tokens.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998111747
+      }
+    ],
+    "4.1 Create `src/motion/prefs.js` and `src/motion/usePrefs.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998111865
+      }
+    ],
+    "4.2 Create `src/motion/math.js` and `src/motion/engine.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998111990
+      }
+    ],
+    "4.6 Create `src/motion/reveal.js` and `src/motion/countUp.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998112143
+      }
+    ],
+    "4.8 Mount the engine and the reveal controller, and update the motion CSS": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998112275
+      }
+    ],
+    "5.1 Create `src/motion/flip.js` and `src/motion/useFlip.js`, with the flip CSS": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998112457
+      }
+    ],
+    "5.3 Create `src/motion/routeTransition.js` and `src/components/RouteStage.jsx`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998112591
+      }
+    ],
+    "5.5 Wire `RouteStage` into the layouts": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998112710
+      }
+    ],
+    "6.1 Add the overlay registry and portal the Modal": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998112817
+      }
+    ],
+    "7. Checkpoint: foundations": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998112929
+      }
+    ],
+    "8.1 Create the `Brand` component and use it in the three places": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998113051
+      }
+    ],
+    "8.2 Share the navigation list and refresh the Dashboard_Shell": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998113170
+      }
+    ],
+    "8.3 Refresh the public pages": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998113295
+      }
+    ],
+    "8.4 Flip the price cards on the billing switch": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998113399
+      }
+    ],
+    "8.5 Refresh the Auth_Pages and flip the sign-up card": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998113520
+      }
+    ],
+    "8.6 Refresh the 404 page": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998113629
+      }
+    ],
+    "8.7 Refresh the dashboard pages and name the icon-only buttons": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998113751
+      }
+    ],
+    "8.8 Remove page-level horizontal overflow from 360 px to 1920 px": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998113977
+      }
+    ],
+    "9. Checkpoint: pages": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998114130
+      }
+    ],
+    "10.1 Create `src/lib/capability3d.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998114248
+      }
+    ],
+    "10.3 Create `src/lib/heroModel.js` and `src/components/StaticHeroVisual.jsx`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998114381
+      }
+    ],
+    "10.5 Create `src/components/View3D.jsx` with `SceneBoundary`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998114510
+      }
+    ],
+    "10.7 Create `src/three/stage.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998114657
+      }
+    ],
+    "10.10 Create `src/three/heroScene.js` and `src/three/scene3d.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998114767
+      }
+    ],
+    "10.11 Build the Home hero stage (D10)": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998114892
+      }
+    ],
+    "11. Checkpoint: 3D runtime": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998115008
+      }
+    ],
+    "12.1 Create `src/palette/shortcut.js` and `src/palette/state.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998115115
+      }
+    ],
+    "12.4 Create `src/palette/search.js` and move the task statuses": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998115249
+      }
+    ],
+    "12.10 Build the provider, dialog and trigger in `src/palette/CommandPalette.jsx`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998115387
+      }
+    ],
+    "12.11 Add the Create_Flow host and wire the palette into the Dashboard_Shell": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998115515
+      }
+    ],
+    "13.1 Create the pure drag helpers in `src/pages/dashboard/boardDrag.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998115669
+      }
+    ],
+    "13.3 Write property test for drop decisions": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998115831
+      }
+    ],
+    "13.4 Write property test for status updates": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998115955
+      }
+    ],
+    "13.6 Send every status change through one function": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998116082
+      }
+    ],
+    "13.7 Create the drag controller `src/pages/dashboard/useBoardDrag.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998116196
+      }
+    ],
+    "13.8 Wire drag-and-drop into `TaskBoard` and style the board": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998116314
+      }
+    ],
+    "14.1 Create `src/lib/orbitModel.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998116445
+      }
+    ],
+    "14.6 Create `src/three/orbitScene.js` and add kind \"orbit\" to `scene3d.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998116571
+      }
+    ],
+    "14.7 Build `OrbitMapSection` in `src/pages/dashboard/orbit.jsx`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998116682
+      }
+    ],
+    "14.8 Rebuild the Overview layout around the Orbit_Map (D9)": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998116779
+      }
+    ],
+    "15.1 Measure the full build and apply the D8 contingency only if it is needed": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998116884
+      }
+    ],
+    "16. Checkpoint: features and budgets": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998117181
+      }
+    ],
+    "17.1 Write `scripts/test-server.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998117314
+      }
+    ],
+    "17.2 Write property test for the sanitized environment": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998117448
+      }
+    ],
+    "17.3 Add the D7 block to `otp()` in `api/_routes.js`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998117568
+      }
+    ],
+    "17.4 Write property test for the D7 block": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998117682
+      }
+    ],
+    "18.1 Write the harness `scripts/smoke/run.mjs` and `scripts/smoke/lib/`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998117816
+      }
+    ],
+    "18.2 Write `scripts/smoke/checks/public.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998117953
+      }
+    ],
+    "18.3 Write `scripts/smoke/checks/hero3d.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998118078
+      }
+    ],
+    "18.5 Write `scripts/smoke/checks/reducedMotion.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998118201
+      }
+    ],
+    "18.7 Write `scripts/smoke/checks/signup.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998118332
+      }
+    ],
+    "18.8 Write `scripts/smoke/checks/dashboardEmpty.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998118462
+      }
+    ],
+    "18.9 Write `scripts/smoke/checks/palette.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998118610
+      }
+    ],
+    "18.10 Write `scripts/smoke/checks/orbit.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998118733
+      }
+    ],
+    "18.11 Write `scripts/smoke/checks/kanban.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998118905
+      }
+    ],
+    "18.12 Write `scripts/smoke/checks/dashboardPages.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998119139
+      }
+    ],
+    "18.13 Write `scripts/smoke/checks/mobile.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998119288
+      }
+    ],
+    "18.15 Write `scripts/smoke/checks/signout.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998119423
+      }
+    ],
+    "19.1 Write the gate runner": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998119546
+      }
+    ],
+    "19.2 Write property test for the gate runner": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998119665
+      }
+    ],
+    "19.3 Write the backend contract check": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998119902
+      }
+    ],
+    "19.4 Write property test for the contract check": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998120000
+      }
+    ],
+    "19.5 Write `scripts/release/live-check.mjs`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998120121
+      }
+    ],
+    "20. Checkpoint: all local quality gates": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998120259
+      }
+    ],
+    "21.1 Report what ships with this deploy, then STOP until the user explicitly says yes": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998120370
+      }
+    ],
+    "22.1 Run `npm run deploy`": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998120527
+      }
+    ],
+    "22.2 Run the live checks": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998120650
+      }
+    ],
+    "23. Roll back the Live_Site (only when the user asks)": [
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998120751
+      },
+      {
+        "executionId": "c80fc0f1-0a09-474e-9f78-27a886bde70d",
+        "chatSessionId": "sess_2e6a8991-41cc-4478-864d-6b153b89beeb",
+        "timestamp": 1794998165992
+      }
+    ],
+    "1.1 Write the release helper libraries in `scripts/release/lib/` (Node built-ins only)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083989810
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795084032383
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795084630998
+      }
+    ],
+    "1.3 Run the Backup verification and write the Release_Record; stop on any difference": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083990136
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795086053087
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795086341951
+      }
+    ],
+    "2.1 Install `playwright-core` and `fast-check` and add the npm scripts": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083990394
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795086367886
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795086901897
+      }
+    ],
+    "2.2 Extract the pure budget logic from `scripts/check-bundle.mjs`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083990641
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795086368192
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795086902551
+      }
+    ],
+    "2.3 Add `.js` extensions to the relative imports of the pure modules": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083990830
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795086910519
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087173353
+      }
+    ],
+    "2.4 Write property test for file-tree checks": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083990970
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087187926
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087834813
+      }
+    ],
+    "2.7 Write unit tests for the rendered `ROLLBACK.md` and the Release_Record contents": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083991329
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087189357
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087837833
+      }
+    ],
+    "3.1 Verify the tokens, Elevation_Levels, focus ring and contrast in `src/depth.css` and `src/index.css`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083991549
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087848646
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795088748879
+      }
+    ],
+    "3.2 Apply D12: remove `backdrop-filter` from raised-level panels inside page content": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083991656
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795088756522
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795091011891
+      }
+    ],
+    "4.1 Verify `prefs.js`, `usePrefs.js`, `engine.js`, `countUp.js`, `reveal.js` and `DynamicEnhancer.jsx`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083991754
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795091094481
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795092505273
+      }
+    ],
+    "5.1 Extract `flipReducer` into `src/motion/flip.js` and verify the Pricing and sign-up flips": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083991850
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795092519799
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795092571664
+      }
+    ],
+    "5.3 Verify the page transition and the portaled overlays": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083991978
+      }
+    ],
+    "6.1 Verify the public pages, the Auth_Pages and the 404 page": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992094
+      }
+    ],
+    "6.2 Verify the Dashboard_Shell and the dashboard pages": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992192
+      }
+    ],
+    "7. Checkpoint: foundations and pages": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992278
+      }
+    ],
+    "8.1 Fix `src/lib/capability3d.js` and verify the rest of the module": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992372
+      }
+    ],
+    "8.4 Extract `src/three/loop.js`, verify `stage.js`, and make the context-loss fallback immediate": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992475
+      }
+    ],
+    "8.7 Verify `View3D`, the hero model, the hero scene and the hero stage": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992560
+      }
+    ],
+    "9.1 Extract `src/palette/state.js` and fix `isPaletteShortcut`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992658
+      }
+    ],
+    "9.4 Fix and verify `src/palette/search.js`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992764
+      }
+    ],
+    "9.10 Verify the provider, dialog, trigger, Create_Flows and shell wiring": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992866
+      }
+    ],
+    "10.1 Verify the pure drag helpers in `boardDrag.js` and `taskStatus.js`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083992968
+      }
+    ],
+    "10.3 Write property test for drop decisions": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993067
+      }
+    ],
+    "10.4 Write property test for status updates": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993164
+      }
+    ],
+    "10.6 Verify the status path, the drag controller and the board styles": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993260
+      }
+    ],
+    "11.1 Fix `src/lib/orbitModel.js` and verify the model": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993359
+      }
+    ],
+    "11.6 Verify `orbitScene.js`, `OrbitMapSection` and the Overview layout": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993459
+      }
+    ],
+    "12.1 Measure the full build and apply the D8 contingency only if it is needed": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993559
+      }
+    ],
+    "13. Checkpoint: features and budgets": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993658
+      }
+    ],
+    "14.1 Fix and verify `scripts/test-server.mjs`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993747
+      }
+    ],
+    "14.2 Write property test for the sanitized environment": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993844
+      }
+    ],
+    "15.1 Write the harness `scripts/smoke/run.mjs` and `scripts/smoke/lib/`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083993949
+      }
+    ],
+    "15.4 Write `scripts/smoke/checks/public.mjs` (reduced context)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083994044
+      }
+    ],
+    "15.5 Write `scripts/smoke/checks/hero3d.mjs` (quiet context, a new context per sub-check)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083994162
+      }
+    ],
+    "15.7 Write `scripts/smoke/checks/reducedMotion.mjs` (reduced, then quiet)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083994257
+      }
+    ],
+    "15.9 Write `scripts/smoke/checks/signup.mjs` (reduced context)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083994375
+      }
+    ],
+    "15.10 Write `scripts/smoke/checks/dashboardEmpty.mjs` (reduced context)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083994489
+      }
+    ],
+    "15.11 Write `scripts/smoke/checks/palette.mjs` (reduced context)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083994587
+      }
+    ],
+    "15.12 Write `scripts/smoke/checks/orbit.mjs` (quiet for the 3D load, reduced for the rest)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083994677
+      }
+    ],
+    "15.13 Write `scripts/smoke/checks/kanban.mjs` (reduced context)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083994779
+      }
+    ],
+    "15.14 Write `scripts/smoke/checks/dashboardPages.mjs` (reduced context)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083994891
+      }
+    ],
+    "15.15 Write `scripts/smoke/checks/mobile.mjs` (quiet context, 390 × 844, touch)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995011
+      }
+    ],
+    "15.17 Write `scripts/smoke/checks/signout.mjs` (reduced context)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995102
+      }
+    ],
+    "16.1 Write the gate runner": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995195
+      }
+    ],
+    "16.2 Write property test for the gate runner": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995286
+      }
+    ],
+    "16.3 Write the frontend-only check `scripts/release/backend-check.mjs`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995386
+      }
+    ],
+    "16.4 Write property test for the contract check and the marker examples": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995492
+      }
+    ],
+    "16.5 Write `scripts/release/live-check.mjs`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995586
+      }
+    ],
+    "17. Checkpoint: all local quality gates": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995694
+      }
+    ],
+    "18.1 Report what ships with this deploy, then STOP until the user replies \"deploy\"": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995807
+      }
+    ],
+    "19.1 Run `npm run deploy`": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083995908
+      }
+    ],
+    "19.2 Run the live checks": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083996022
+      }
+    ],
+    "20. Roll back the Live_Site (only when the user asks)": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795083996113
+      },
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795084016628
+      }
+    ],
+    "1. Verify the Backup and write the Release_Record": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795086342160
+      }
+    ],
+    "2. Install the test tooling and prepare the code for Node tests": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795087839543
+      }
+    ],
+    "3. Verify and fix the Design_System": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795091012101
+      }
+    ],
+    "4. Verify and fix the Motion_System core": [
+      {
+        "executionId": "ab3c925f-0f11-43db-a761-d62f02b94f24",
+        "chatSessionId": "sess_2908be12-7111-433a-8170-1283efe8c819",
+        "timestamp": 1795092505406
+      }
+    ]
+  }
+}

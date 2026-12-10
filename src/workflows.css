@@ -1,0 +1,508 @@
+/* Project Workflows builder styles. All classes prefixed wf-.
+   Uses tokens from depth.css (--ease-out, --elev-*, --focus-ring-color, --z-*)
+   and nexora-3d.css (--neon-*, --glow-*). */
+
+/* ---------- Themes ---------- */
+.wf-tab,
+[data-wf-theme="neon"] {
+  --wf-grid-dot: rgba(148, 163, 184, 0.28);
+  --wf-panel: rgba(15, 20, 45, 0.72);
+  --wf-border: rgba(148, 163, 255, 0.18);
+  --wf-bg: #070b1f;
+  --wf-c-trigger: #22d3ee;
+  --wf-c-condition: #fbbf24;
+  --wf-c-run_agent: #a78bfa;
+  --wf-c-create_task: #2dd4bf;
+  --wf-c-update_task: #60a5fa;
+  --wf-c-create_report: #818cf8;
+  --wf-c-notify: #f472b6;
+}
+[data-wf-theme="aurora"] {
+  --wf-grid-dot: rgba(52, 211, 153, 0.22);
+  --wf-panel: rgba(6, 18, 16, 0.74);
+  --wf-border: rgba(52, 211, 153, 0.2);
+  --wf-bg: #05070a;
+  --wf-c-trigger: #34d399;
+  --wf-c-condition: #a3e635;
+  --wf-c-run_agent: #c084fc;
+  --wf-c-create_task: #2dd4bf;
+  --wf-c-update_task: #38bdf8;
+  --wf-c-create_report: #e879f9;
+  --wf-c-notify: #f0abfc;
+}
+[data-wf-theme="solar"] {
+  --wf-grid-dot: rgba(251, 191, 36, 0.22);
+  --wf-panel: rgba(40, 22, 10, 0.74);
+  --wf-border: rgba(251, 146, 60, 0.22);
+  --wf-bg: #1a0f08;
+  --wf-c-trigger: #fbbf24;
+  --wf-c-condition: #fb923c;
+  --wf-c-run_agent: #f87171;
+  --wf-c-create_task: #facc15;
+  --wf-c-update_task: #fdba74;
+  --wf-c-create_report: #fca5a5;
+  --wf-c-notify: #fb7185;
+}
+.wf-tab, [data-wf-theme] {
+  --wf-text: #e2e8f0;
+  --wf-muted: #94a3b8;
+  --wf-danger: #f87171;
+  --wf-success: #34d399;
+  --wf-ease: var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+/* ---------- Layout ---------- */
+.wf-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--wf-text);
+}
+.wf-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--wf-panel);
+  border: 1px solid var(--wf-border);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: var(--elev-surface-shadow, 0 2px 8px rgba(0, 0, 0, 0.3));
+}
+.wf-toolbar button:focus-visible,
+.wf-node:focus-visible,
+.wf-palette button:focus-visible {
+  outline: 2px solid var(--focus-ring-color, var(--wf-c-trigger));
+  outline-offset: 2px;
+}
+.wf-editor-slot {
+  display: grid;
+  grid-template-columns: 200px 1fr 280px;
+  gap: 12px;
+  min-height: 560px;
+}
+@media (max-width: 1000px) {
+  .wf-editor-slot { grid-template-columns: 1fr; }
+}
+
+/* ---------- Canvas ---------- */
+.wf-canvas {
+  position: relative;
+  overflow: hidden;
+  min-height: 560px;
+  background:
+    radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.45) 100%),
+    var(--wf-bg);
+  border: 1px solid var(--wf-border);
+  border-radius: 14px;
+  touch-action: none;
+  user-select: none;
+}
+
+/* ---------- Node ---------- */
+.wf-node {
+  --wf-node-color: var(--wf-c-trigger);
+  position: absolute;
+  width: 200px;
+  padding: 10px 12px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 10px;
+  align-items: center;
+  color: var(--wf-text);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0) 42%),
+    linear-gradient(135deg, color-mix(in srgb, var(--wf-node-color) 12%, transparent), transparent 60%),
+    rgba(15, 23, 42, 0.62);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--wf-node-color);
+  border-radius: 12px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 0 18px color-mix(in srgb, var(--wf-node-color) 45%, transparent),
+    0 0 42px color-mix(in srgb, var(--wf-node-color) 18%, transparent),
+    0 6px 18px rgba(0, 0, 0, 0.4);
+  cursor: grab;
+  animation: wf-node-in 280ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+  transition: box-shadow 160ms var(--wf-ease), border-color 160ms var(--wf-ease), transform 120ms var(--wf-ease), opacity 250ms var(--wf-ease);
+  /* Tilt (Req 9.4). Position uses left/top and shake uses `translate`, so `transform` is free. */
+  transform: perspective(700px) rotateX(var(--wf-tilt-x, 0deg)) rotateY(var(--wf-tilt-y, 0deg));
+}
+.wf-node[data-type="trigger"] { --wf-node-color: var(--wf-c-trigger); }
+.wf-node[data-type="condition"] { --wf-node-color: var(--wf-c-condition); }
+.wf-node[data-type="run_agent"] { --wf-node-color: var(--wf-c-run_agent); }
+.wf-node[data-type="create_task"] { --wf-node-color: var(--wf-c-create_task); }
+.wf-node[data-type="update_task"] { --wf-node-color: var(--wf-c-update_task); }
+.wf-node[data-type="create_report"] { --wf-node-color: var(--wf-c-create_report); }
+.wf-node[data-type="notify"] { --wf-node-color: var(--wf-c-notify); }
+
+.wf-node-icon {
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  color: var(--wf-node-color);
+  background: color-mix(in srgb, var(--wf-node-color) 18%, transparent);
+  border: 1px solid color-mix(in srgb, var(--wf-node-color) 45%, transparent);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--wf-node-color) 40%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+.wf-node-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.wf-node-summary {
+  font-size: 0.75rem;
+  color: var(--wf-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.wf-handle {
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: var(--wf-bg);
+  border: 2px solid var(--wf-node-color);
+  box-shadow: 0 0 6px var(--wf-node-color);
+  cursor: crosshair;
+  transition: transform 120ms var(--wf-ease);
+}
+.wf-handle.is-input { left: -7px; }
+.wf-handle.is-output { right: -7px; }
+.wf-handle.is-compatible {
+  transform: scale(1.6);
+  background: var(--wf-node-color);
+  box-shadow: 0 0 10px var(--wf-node-color), 0 0 20px color-mix(in srgb, var(--wf-node-color) 60%, transparent);
+}
+@keyframes wf-node-in {
+  from { opacity: 0; transform: scale(0.6); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.wf-node.is-selected {
+  box-shadow:
+    0 0 0 2px var(--wf-node-color),
+    0 0 24px color-mix(in srgb, var(--wf-node-color) 60%, transparent),
+    0 6px 18px rgba(0, 0, 0, 0.4);
+}
+.wf-node.is-invalid {
+  border-color: var(--wf-danger);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--wf-danger) 55%, transparent);
+}
+.wf-node.is-running {
+  box-shadow: 0 0 28px color-mix(in srgb, var(--wf-node-color) 75%, transparent);
+}
+.wf-node.is-succeeded { border-color: var(--wf-success); }
+.wf-node.is-failed {
+  border-color: var(--wf-danger);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--wf-danger) 60%, transparent);
+}
+.wf-node.is-skipped { opacity: 0.45; filter: grayscale(0.6); }
+
+/* ---------- Palette ---------- */
+.wf-palette {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+  background: var(--wf-panel);
+  border: 1px solid var(--wf-border);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+.wf-palette-item {
+  --wf-node-color: var(--wf-c-trigger);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  color: var(--wf-text);
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--wf-node-color) 40%, transparent);
+  border-radius: 8px;
+  cursor: grab;
+  text-align: left;
+}
+.wf-palette-item:hover { box-shadow: 0 0 10px color-mix(in srgb, var(--wf-node-color) 40%, transparent); }
+.wf-palette-item[data-type="trigger"] { --wf-node-color: var(--wf-c-trigger); }
+.wf-palette-item[data-type="condition"] { --wf-node-color: var(--wf-c-condition); }
+.wf-palette-item[data-type="run_agent"] { --wf-node-color: var(--wf-c-run_agent); }
+.wf-palette-item[data-type="create_task"] { --wf-node-color: var(--wf-c-create_task); }
+.wf-palette-item[data-type="update_task"] { --wf-node-color: var(--wf-c-update_task); }
+.wf-palette-item[data-type="create_report"] { --wf-node-color: var(--wf-c-create_report); }
+.wf-palette-item[data-type="notify"] { --wf-node-color: var(--wf-c-notify); }
+
+/* ---------- Settings panel ---------- */
+.wf-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  overflow-y: auto;
+  background: var(--wf-panel);
+  border: 1px solid var(--wf-border);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+.wf-settings label { display: flex; flex-direction: column; gap: 4px; font-size: 0.8rem; color: var(--wf-muted); }
+.wf-settings .wf-error { color: var(--wf-danger); font-size: 0.75rem; }
+
+/* ---------- Execution list ---------- */
+.wf-exec-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.wf-exec-list > li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  background: var(--wf-panel);
+  border: 1px solid var(--wf-border);
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.wf-exec-panel { display: flex; flex-direction: column; gap: 6px; }
+.wf-exec-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.wf-exec-list > li { padding: 0; }
+.wf-exec-item { display: flex; flex: 1; align-items: center; gap: 8px; padding: 8px 10px; background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; border-radius: 8px; }
+.wf-exec-item.is-selected { outline: 2px solid var(--wf-c-trigger); }
+.wf-exec-time, .wf-exec-empty { color: var(--wf-muted); font-size: 0.75rem; margin-left: auto; }
+.wf-exec-empty { margin: 0; }
+.wf-node-output, .wf-node-error { max-height: 280px; overflow: auto; white-space: pre-wrap; word-break: break-word; font-size: 0.75rem; padding: 8px; border-radius: 8px; background: rgba(2, 6, 23, 0.6); margin: 6px 0 0; }
+.wf-node-error { color: var(--wf-danger); }
+/* ---------- Minimap ---------- */
+.wf-minimap {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 160px;
+  height: 110px;
+  background: rgba(2, 6, 23, 0.75);
+  border: 1px solid var(--wf-border);
+  border-radius: 8px;
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+  cursor: pointer;
+  z-index: 2;
+  touch-action: none;
+}
+.wf-minimap-edge { stroke: var(--wf-grid-dot); stroke-width: 1; }
+.wf-minimap-view { fill: color-mix(in srgb, var(--wf-c-trigger) 8%, transparent); stroke: var(--wf-c-trigger); stroke-width: 1; pointer-events: none; }
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .wf-tab *,
+  .wf-tab *::before,
+  .wf-tab *::after {
+    animation: none !important;
+    transition-duration: 0ms !important;
+  }
+}
+/* ---------- Tab list controls ---------- */
+.wf-tab-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.wf-row-actions { display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.wf-toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--wf-muted); cursor: pointer; }
+.wf-toggle input { accent-color: var(--wf-c-trigger); cursor: pointer; }
+.wf-toggle input:disabled { cursor: not-allowed; }
+/* ---------- Canvas editor ---------- */
+.wf-canvas-wrap { grid-column: 1 / 3; display: grid; grid-template-columns: 200px 1fr; gap: 12px; min-width: 0; }
+.wf-canvas-wrap.is-readonly { grid-template-columns: 1fr; }
+@media (max-width: 1000px) {
+  .wf-canvas-wrap { grid-column: auto; grid-template-columns: 1fr; }
+}
+.wf-canvas:focus-visible { outline: 2px solid var(--focus-ring-color, var(--wf-c-trigger)); outline-offset: 2px; }
+.wf-canvas-layer { position: absolute; inset: 0; transform-origin: 0 0; }
+.wf-edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.wf-edge-line { fill: none; stroke-width: 2; pointer-events: stroke; cursor: pointer; }
+.wf-edge-glow { fill: none; stroke-width: 6; opacity: 0.35; filter: blur(3px); }
+.wf-edge-preview {
+  --wf-preview-color: var(--wf-c-trigger);
+  fill: none; stroke: var(--wf-preview-color); stroke-width: 2; stroke-dasharray: 6 5;
+  filter: drop-shadow(0 0 4px var(--wf-preview-color)) drop-shadow(0 0 10px var(--wf-preview-color));
+  animation: wf-dash 600ms linear infinite;
+}
+@keyframes wf-dash { to { stroke-dashoffset: -22; } }
+.wf-grid { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.wf-handle-label { position: absolute; left: 16px; top: -4px; font-size: 0.65rem; color: var(--wf-muted); pointer-events: none; }
+.wf-canvas-tools { position: absolute; left: 12px; top: 12px; display: flex; gap: 4px; z-index: 2; }
+.wf-canvas-tools button {
+  min-width: 30px; height: 28px; padding: 0 8px; display: inline-grid; place-items: center;
+  color: var(--wf-text); background: var(--wf-panel); border: 1px solid var(--wf-border); border-radius: 6px; cursor: pointer;
+}
+.wf-canvas-tools button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* 2D/3D view toggle (Req 6.2) */
+.wf-view-toolbar { grid-column: 1 / -1; justify-self: start; }
+.wf-view-toolbar button[aria-pressed="true"] { color: var(--wf-c-trigger); }
+.wf-view3d { grid-column: 1 / span 2; position: relative; min-height: 560px; }
+.wf-view3d .view3d { position: relative; width: 100%; height: 100%; min-height: 560px; }
+@media (max-width: 1000px) { .wf-view3d { grid-column: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .wf-node, .wf-edge-preview { animation: none !important; }
+}
+/* ---------- Execution effects (Req 8.4–8.6) ---------- */
+.wf-particles { position: absolute; left: 0; top: 0; width: 1px; height: 1px; pointer-events: none; }
+.wf-node { isolation: isolate; }
+.wf-node.is-running::after,
+.wf-node.is-burst::before {
+  content: ""; position: absolute; inset: -2px; border-radius: inherit; pointer-events: none; z-index: -1;
+}
+.wf-node.is-running::after {
+  border: 2px solid var(--wf-node-color);
+  animation: wf-pulse-ring 1.4s ease-out infinite;
+}
+@keyframes wf-pulse-ring {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(1.18); opacity: 0; }
+}
+.wf-node.is-burst::before {
+  background: radial-gradient(circle, color-mix(in srgb, var(--wf-success) 70%, transparent) 0%, transparent 70%);
+  animation: wf-burst 400ms ease-out forwards;
+}
+@keyframes wf-burst {
+  0% { transform: scale(0.6); opacity: 0.9; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+.wf-node.is-shake { border-color: var(--wf-danger); animation: wf-shake 300ms ease-in-out; }
+@keyframes wf-shake {
+  0%, 100% { translate: 0 0; }
+  20% { translate: -6px 0; }
+  40% { translate: 5px 0; }
+  60% { translate: -4px 0; }
+  80% { translate: 2px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wf-particles { display: none; }
+  .wf-node.is-running::after, .wf-node.is-burst::before { animation: none !important; display: none; }
+  .wf-node.is-shake { animation: none !important; }
+}
+/* ---------- Extra effects (Req 9.3–9.8) ---------- */
+/* Aurora: two blurred radial gradients behind the dot grid, transform-only animation. */
+.wf-aurora { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.wf-aurora::before,
+.wf-aurora::after {
+  content: ""; position: absolute; width: 70%; height: 80%; border-radius: 50%;
+  filter: blur(60px); opacity: 0.32; will-change: transform;
+  animation: wf-aurora 20s ease-in-out infinite alternate;
+}
+.wf-aurora::before { left: -10%; top: -20%; background: radial-gradient(circle, var(--wf-c-trigger) 0%, transparent 65%); }
+.wf-aurora::after { right: -10%; bottom: -25%; background: radial-gradient(circle, var(--wf-c-run_agent) 0%, transparent 65%); animation-direction: alternate-reverse; }
+@keyframes wf-aurora {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(18%, 12%) scale(1.15); }
+  100% { transform: translate(-8%, 20%) scale(0.95); }
+}
+/* Sheen: a highlight band that follows the pointer across a tilted card. */
+.wf-node.is-tilt {
+  background:
+    linear-gradient(105deg, transparent calc(var(--wf-sheen-x, 50%) - 22%), rgba(255, 255, 255, 0.16) var(--wf-sheen-x, 50%), transparent calc(var(--wf-sheen-x, 50%) + 22%)),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0) 42%),
+    linear-gradient(135deg, color-mix(in srgb, var(--wf-node-color) 12%, transparent), transparent 60%),
+    rgba(15, 23, 42, 0.62);
+}
+/* Scan line while an execution runs. The bar sits at the element's bottom edge. */
+.wf-scan {
+  position: absolute; left: 0; right: 0; top: 0; height: 100%; z-index: 1; pointer-events: none;
+  background: linear-gradient(to bottom, transparent 80%, color-mix(in srgb, var(--wf-c-trigger) 10%, transparent) calc(100% - 2px), var(--wf-c-trigger) calc(100% - 2px));
+  animation: wf-scan 2.4s linear infinite;
+}
+@keyframes wf-scan { from { transform: translateY(-100%); } to { transform: translateY(0); } }
+/* Failure: red inset flash on the canvas, glitch on the failed node. */
+.wf-canvas.is-fail-flash { box-shadow: inset 0 0 0 2px var(--wf-danger), inset 0 0 40px color-mix(in srgb, var(--wf-danger) 45%, transparent); }
+.wf-node.is-glitch { border-color: var(--wf-danger); animation: wf-glitch 600ms steps(1, end); }
+@keyframes wf-glitch {
+  0% { clip-path: inset(0 0 0 0); translate: 0 0; }
+  15% { clip-path: inset(10% 0 55% 0); translate: -5px 0; }
+  30% { clip-path: inset(60% 0 8% 0); translate: 4px 0; }
+  45% { clip-path: inset(25% 0 35% 0); translate: -3px 1px; }
+  60% { clip-path: inset(0 0 70% 0); translate: 3px -1px; }
+  75% { clip-path: inset(40% 0 20% 0); translate: -2px 0; }
+  100% { clip-path: inset(0 0 0 0); translate: 0 0; }
+}
+/* Delete dissolve: the card fades while particles scatter. */
+.wf-node.is-dissolving { opacity: 0; pointer-events: none; }
+/* ---------- Theme picker (Req 9.1) ---------- */
+.wf-theme-picker { display: inline-flex; gap: 6px; margin-left: 8px; }
+.wf-theme-swatch { display: inline-flex; align-items: center; gap: 6px; }
+.wf-swatch-dot { width: 12px; height: 12px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.4); }
+.wf-theme-swatch[data-swatch="neon"] .wf-swatch-dot { background: linear-gradient(135deg, #22d3ee, #a78bfa 55%, #f472b6); }
+.wf-theme-swatch[data-swatch="aurora"] .wf-swatch-dot { background: linear-gradient(135deg, #34d399, #c084fc 55%, #f0abfc); }
+.wf-theme-swatch[data-swatch="solar"] .wf-swatch-dot { background: linear-gradient(135deg, #fbbf24, #fb923c 55%, #f87171); }
+.wf-theme-swatch[aria-pressed="true"] .wf-swatch-dot { box-shadow: 0 0 0 2px var(--wf-text); }
+/* ---------- Reduced motion, all effects (Req 8.12) ----------
+   Applies under the OS setting and when the tab says so via data-reduced-motion.
+   Only movement is removed; glows, gradients and colors stay. */
+@media (prefers-reduced-motion: reduce) {
+  .wf-tab, .wf-tab *, .wf-tab *::before, .wf-tab *::after { animation: none !important; transition: none !important; }
+  .wf-node, .wf-edge-preview, .wf-node.is-shake { animation: none !important; }
+  .wf-node.is-running::after, .wf-node.is-burst::before { animation: none !important; display: none; }
+  .wf-particles { display: none; }
+  .wf-aurora::before, .wf-aurora::after, .wf-node.is-glitch { animation: none !important; }
+  .wf-scan { display: none; }
+  .wf-node { transform: none !important; }
+}
+.wf-tab[data-reduced-motion="true"],
+.wf-tab[data-reduced-motion="true"] *,
+.wf-tab[data-reduced-motion="true"] *::before,
+.wf-tab[data-reduced-motion="true"] *::after { animation: none !important; transition: none !important; }
+.wf-tab[data-reduced-motion="true"] .wf-node,
+.wf-tab[data-reduced-motion="true"] .wf-edge-preview,
+.wf-tab[data-reduced-motion="true"] .wf-node.is-shake { animation: none !important; }
+.wf-tab[data-reduced-motion="true"] .wf-node.is-running::after,
+.wf-tab[data-reduced-motion="true"] .wf-node.is-burst::before { animation: none !important; display: none; }
+.wf-tab[data-reduced-motion="true"] .wf-particles { display: none; }
+.wf-tab[data-reduced-motion="true"] .wf-aurora::before,
+.wf-tab[data-reduced-motion="true"] .wf-aurora::after,
+.wf-tab[data-reduced-motion="true"] .wf-node.is-glitch { animation: none !important; }
+.wf-tab[data-reduced-motion="true"] .wf-scan { display: none; }
+.wf-tab[data-reduced-motion="true"] .wf-node { transform: none !important; }
+
+/* Settings panel fields: dark glass inputs matching the theme */
+.wf-tab .wf-settings input,
+.wf-tab .wf-settings select,
+.wf-tab .wf-settings textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--wf-border);
+  background: color-mix(in srgb, var(--wf-bg) 80%, #fff 4%);
+  color: #e6edf7;
+  font: inherit;
+  font-size: 0.85rem;
+  color-scheme: dark;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.wf-tab .wf-settings textarea { min-height: 72px; resize: vertical; }
+.wf-tab .wf-settings select option { background: var(--wf-bg); color: #e6edf7; }
+.wf-tab .wf-settings input:focus,
+.wf-tab .wf-settings select:focus,
+.wf-tab .wf-settings textarea:focus {
+  border-color: var(--wf-c-trigger);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--wf-c-trigger) 25%, transparent);
+}
+.wf-tab .wf-settings input:disabled,
+.wf-tab .wf-settings select:disabled { opacity: 0.55; }
+.wf-tab .wf-settings > * + * { margin-top: 10px; }
+.wf-tab .wf-settings .wf-muted { display: block; font-size: 0.78rem; color: var(--wf-muted); }
+.wf-tab .wf-help { display: block; font-size: 0.72rem; color: var(--wf-muted); }
+.wf-tab .wf-help code { color: var(--wf-c-trigger); }
+.wf-tab .wf-error-list { margin: 6px 0 0; padding-left: 18px; font-size: 0.78rem; }
+.wf-tab .wf-error-list button { background: none; border: 0; padding: 0; color: var(--wf-c-trigger); cursor: pointer; font: inherit; }

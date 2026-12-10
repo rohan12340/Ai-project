@@ -1,0 +1,76 @@
+/* Lazy-loaded styles for AmplifyCloudPanel multi-feature tabs & live AWS metrics */
+.amplify-mode-tabs {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0;
+}
+.amplify-mode-tab {
+  display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px;
+  border-radius: 10px; font-size: .74rem; font-weight: 600; cursor: pointer;
+  color: var(--text-soft); background: rgba(6,18,28,.82);
+  border: 1px solid rgba(103,232,210,.15);
+  transition: transform .18s var(--ease-out), border-color .2s, color .2s, background .2s, box-shadow .2s;
+}
+.amplify-mode-tab:hover {
+  transform: translateY(-1px); color: var(--text); border-color: rgba(255,153,0,.4);
+}
+.amplify-mode-tab:active { transform: translateY(1px) scale(.97); }
+.amplify-mode-tab.is-active {
+  color: #ffbe5c; border-color: rgba(255,153,0,.55);
+  background: linear-gradient(135deg, rgba(255,153,0,.16), rgba(103,232,210,.08));
+  box-shadow: 0 8px 20px rgba(0,0,0,.32), 0 0 16px rgba(255,153,0,.14);
+}
+
+.amplify-aws-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px;
+}
+.amplify-aws-card {
+  padding: 14px 16px; border-radius: 14px;
+  background: linear-gradient(145deg, rgba(10,26,40,.92), rgba(4,12,22,.94));
+  border: 1px solid rgba(103,232,210,.16);
+  box-shadow: 0 10px 26px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.04);
+}
+.amplify-aws-card small { display: block; color: var(--text-muted); font-size: .68rem; }
+.amplify-aws-card strong { display: block; margin: 5px 0 3px; font-size: 1.15rem; color: var(--text); }
+.amplify-aws-card span { font-size: .72rem; color: var(--primary); }
+
+.amplify-feature-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+}
+.amplify-feature-tile {
+  display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 13px;
+  text-decoration: none; color: var(--text-soft);
+  background: rgba(6,18,28,.84); border: 1px solid rgba(103,232,210,.15);
+  box-shadow: 0 8px 20px rgba(0,0,0,.26), inset 0 1px 0 rgba(255,255,255,.04);
+  transition: transform .18s var(--ease-out), border-color .2s, color .2s, background .2s;
+}
+.amplify-feature-tile:hover {
+  transform: translateY(-2px); color: var(--text);
+  border-color: rgba(103,232,210,.42); background: rgba(103,232,210,.09);
+}
+.amplify-feature-tile b, .amplify-feature-tile small { display: block; line-height: 1.25; }
+.amplify-feature-tile b { font-size: .78rem; color: var(--text); }
+.amplify-feature-tile small { font-size: .66rem; color: var(--text-muted); margin-top: 2px; }
+
+.amplify-live-metric {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 7px 10px; border-radius: 8px; font-size: .74rem;
+  background: rgba(103,232,210,.06); border: 1px solid rgba(103,232,210,.14);
+}
+.amplify-live-metric b { color: var(--primary); font-weight: 700; }
+
+@media (max-width: 900px) {
+  .amplify-aws-grid { grid-template-columns: repeat(2, 1fr); }
+  .amplify-feature-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 540px) {
+  .amplify-aws-grid, .amplify-feature-grid { grid-template-columns: 1fr; }
+}
+
+/* Keep panel height stable across mode switches so sections below never jump */
+@media (min-width: 961px) {
+  .amplify-body {
+    min-height: 445px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+}

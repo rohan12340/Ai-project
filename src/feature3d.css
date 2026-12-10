@@ -1,0 +1,70 @@
+/* Lazy-loaded futuristic 3D Feature Hub styles (zero entry-bundle impact) */
+.f3d-hub {
+  position: relative; overflow: hidden; margin-bottom: 20px; padding: 16px 18px;
+  border-radius: 20px;
+  border: 1px solid rgba(103,232,210,.22);
+  background:
+    radial-gradient(ellipse 60% 70% at 90% 10%, rgba(167,139,250,.13), transparent 60%),
+    radial-gradient(ellipse 55% 65% at 10% 90%, rgba(103,232,210,.11), transparent 60%),
+    linear-gradient(145deg, rgba(12,28,44,.94), rgba(4,12,22,.96));
+  box-shadow: 0 22px 58px rgba(0,0,0,.44), inset 0 1px 0 rgba(255,255,255,.06);
+}
+.f3d-hub::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px;
+  background: linear-gradient(90deg, transparent 5%, rgba(103,232,210,.65) 35%, rgba(167,139,250,.65) 70%, transparent 95%);
+}
+.f3d-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.f3d-id { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.f3d-thumb {
+  width: 46px; height: 46px; border-radius: 13px; object-fit: cover; flex-shrink: 0;
+  border: 1px solid rgba(103,232,210,.38);
+  box-shadow: 0 0 22px rgba(103,232,210,.24);
+}
+.f3d-id h3 { margin: 2px 0 0; font-size: 1rem; font-weight: 700; letter-spacing: -.02em; }
+.f3d-aws {
+  display: flex; align-items: center; gap: 7px; flex-wrap: wrap;
+}
+.f3d-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 4px 10px; border-radius: 999px; font-size: .66rem; font-weight: 600;
+  color: var(--primary); background: rgba(103,232,210,.09);
+  border: 1px solid rgba(103,232,210,.22);
+}
+.f3d-chip.amber { color: #ffbe5c; background: rgba(255,153,0,.1); border-color: rgba(255,153,0,.28); }
+.f3d-chip i { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 8px #4ade80; }
+
+.f3d-dock {
+  display: flex; align-items: center; gap: 8px; margin-top: 14px; padding-top: 12px;
+  border-top: 1px solid rgba(103,232,210,.1);
+  overflow-x: auto; scrollbar-width: none; touch-action: pan-x;
+}
+.f3d-dock::-webkit-scrollbar { display: none; }
+.f3d-node {
+  position: relative; display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 12px; border-radius: 12px; text-decoration: none; white-space: nowrap;
+  color: var(--text-soft); background: rgba(6,18,28,.84);
+  border: 1px solid rgba(103,232,210,.14);
+  box-shadow: 0 6px 16px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.04);
+  transition: transform .18s var(--ease-out), border-color .2s, color .2s, background .2s, box-shadow .2s;
+}
+.f3d-node:hover {
+  transform: translateY(-2px); color: var(--text);
+  border-color: rgba(103,232,210,.38); background: rgba(103,232,210,.1);
+}
+.f3d-node:active { transform: translateY(1px) scale(.97); }
+.f3d-node.is-current {
+  color: var(--primary); border-color: rgba(103,232,210,.55);
+  background: linear-gradient(135deg, rgba(103,232,210,.16), rgba(167,139,250,.1));
+  box-shadow: 0 10px 24px rgba(0,0,0,.35), 0 0 16px rgba(103,232,210,.16);
+}
+.f3d-node-icon {
+  display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px;
+  background: rgba(103,232,210,.12); color: var(--primary);
+}
+.f3d-node.tone-violet .f3d-node-icon { background: rgba(167,139,250,.14); color: var(--secondary); }
+.f3d-node.tone-amber .f3d-node-icon { background: rgba(255,153,0,.14); color: #ffbe5c; }
+.f3d-node.tone-pink .f3d-node-icon { background: rgba(244,122,182,.14); color: var(--pink); }
+.f3d-node.tone-blue .f3d-node-icon { background: rgba(124,156,255,.14); color: var(--primary-2); }
+.f3d-node span { font-size: .74rem; font-weight: 600; }

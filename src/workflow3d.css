@@ -1,0 +1,164 @@
+/* Lazy-loaded 3D Connected Workflow Studio styles (zero entry-bundle impact) */
+.wf3d-panel {
+  margin: 18px 0;
+  padding: 22px 24px;
+  border-radius: 20px;
+  border: 1px solid rgba(103,232,210,.22);
+  background:
+    radial-gradient(ellipse 55% 60% at 15% 20%, rgba(103,232,210,.09), transparent 60%),
+    radial-gradient(ellipse 50% 60% at 85% 80%, rgba(167,139,250,.1), transparent 60%),
+    linear-gradient(145deg, rgba(12,28,42,.94), rgba(5,14,24,.96));
+  box-shadow: 0 24px 64px rgba(0,0,0,.44), 0 1px 0 rgba(255,255,255,.06) inset;
+}
+.wf3d-head {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap;
+}
+.wf3d-head h3 { margin: 6px 0 4px; font-size: 1.12rem; font-weight: 700; }
+.wf3d-sub { margin: 0; color: var(--text-soft); font-size: .78rem; }
+
+.wf3d-chain {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 16px 0 14px;
+}
+.wf3d-step {
+  display: flex; align-items: center; gap: 9px; padding: 10px 11px;
+  border-radius: 12px; cursor: pointer; text-align: left;
+  color: var(--text-soft); background: rgba(6,18,28,.82);
+  border: 1px solid rgba(103,232,210,.14);
+  box-shadow: 0 6px 18px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.04);
+  transition: transform .18s var(--ease-out), border-color .2s, background .2s, box-shadow .2s;
+}
+.wf3d-step:hover { transform: translateY(-2px); color: var(--text); border-color: rgba(103,232,210,.36); }
+.wf3d-step:active { transform: translateY(1px) scale(.975); }
+.wf3d-step.is-active {
+  color: var(--text); border-color: rgba(103,232,210,.55);
+  background: linear-gradient(135deg, rgba(103,232,210,.15), rgba(167,139,250,.1));
+  box-shadow: 0 10px 24px rgba(0,0,0,.34), 0 0 18px rgba(103,232,210,.14);
+}
+.wf3d-step-icon {
+  display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+  color: var(--primary); background: rgba(103,232,210,.12); border: 1px solid rgba(103,232,210,.24);
+}
+.wf3d-step b, .wf3d-step small { display: block; line-height: 1.2; }
+.wf3d-step b { font-size: .74rem; color: var(--text); }
+.wf3d-step small { font-size: .63rem; color: var(--text-muted); margin-top: 2px; }
+
+.wf3d-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px; align-items: stretch; }
+.wf3d-stage {
+  position: relative; min-height: 300px; border-radius: 16px; overflow: hidden;
+  border: 1px solid rgba(103,232,210,.2);
+  background:
+    radial-gradient(ellipse 65% 65% at 50% 45%, rgba(103,232,210,.09), transparent 70%),
+    rgba(2,9,15,.86);
+  box-shadow: inset 0 0 46px rgba(0,0,0,.5);
+}
+.wf3d-stage-hint {
+  position: absolute; left: 12px; bottom: 10px; z-index: 2; pointer-events: none;
+  padding: 4px 10px; border-radius: 999px; font-size: .64rem; font-weight: 600;
+  color: var(--text-soft); background: rgba(4,12,20,.78); border: 1px solid rgba(103,232,210,.18);
+}
+
+.wf3d-launcher {
+  display: flex; flex-direction: column; gap: 11px; padding: 16px; border-radius: 15px;
+  background: linear-gradient(145deg, rgba(10,26,40,.92), rgba(4,12,22,.94));
+  border: 1px solid rgba(103,232,210,.18);
+  box-shadow: 0 12px 32px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.05);
+}
+.wf3d-launcher-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.wf3d-launcher-head h4 { margin: 0; font-size: .94rem; font-weight: 700; }
+.wf3d-field { display: flex; flex-direction: column; gap: 4px; font-size: .72rem; color: var(--text-soft); }
+.wf3d-field input, .wf3d-field select, .wf3d-field textarea {
+  width: 100%; padding: 8px 11px; border-radius: 9px;
+  border: 1px solid rgba(103,232,210,.18); background: rgba(3,10,18,.82);
+  color: var(--text); font-size: .8rem;
+}
+.wf3d-field input:focus, .wf3d-field select:focus, .wf3d-field textarea:focus {
+  outline: none; border-color: var(--primary); box-shadow: 0 0 0 2px rgba(103,232,210,.16);
+}
+.wf3d-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
+.wf3d-links { display: flex; gap: 6px; flex-wrap: wrap; padding-top: 8px; border-top: 1px solid rgba(103,232,210,.1); }
+.wf3d-link-pill {
+  display: inline-flex; align-items: center; gap: 5px; padding: 4px 9px; border-radius: 999px;
+  font-size: .68rem; color: var(--text-soft); background: rgba(103,232,210,.06);
+  border: 1px solid rgba(103,232,210,.14); text-decoration: none;
+  transition: color .18s, border-color .18s, background .18s;
+}
+.wf3d-link-pill:hover { color: var(--primary); border-color: rgba(103,232,210,.36); background: rgba(103,232,210,.12); }
+
+@media (max-width: 1020px) {
+  .wf3d-chain { grid-template-columns: repeat(2, 1fr); }
+  .wf3d-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .wf3d-chain { grid-template-columns: 1fr; }
+}
+
+.wf3d-head-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.wf3d-sound-btn[aria-pressed="true"] { border-color: rgba(103,232,210,.38); color: var(--primary); }
+
+/* Swipeable 3D Feature Deck */
+.wf3d-swipe-deck {
+  position: relative; display: flex; align-items: center; gap: 10px;
+  margin: 0 0 14px; padding: 12px 14px; border-radius: 16px;
+  background: linear-gradient(135deg, rgba(10,26,40,.92), rgba(4,14,24,.94));
+  border: 1px solid rgba(103,232,210,.2);
+  box-shadow: 0 14px 36px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.05);
+  touch-action: pan-y; user-select: none; overflow: hidden;
+}
+.wf3d-swipe-nav {
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
+  color: var(--text-soft); background: rgba(103,232,210,.08);
+  border: 1px solid rgba(103,232,210,.2); cursor: pointer;
+  transition: color .18s, border-color .18s, transform .18s;
+}
+.wf3d-swipe-nav:hover { color: var(--primary); border-color: rgba(103,232,210,.45); transform: scale(1.06); }
+.wf3d-swipe-nav:active { transform: scale(.94); }
+
+.wf3d-swipe-card {
+  position: relative; flex: 1; min-width: 0; display: flex; align-items: center; gap: 14px;
+  animation: wf3d-swipe-next .26s cubic-bezier(.22,1,.36,1) both;
+}
+.wf3d-swipe-card.dir-prev { animation-name: wf3d-swipe-prev; }
+@keyframes wf3d-swipe-next {
+  from { opacity: 0; transform: perspective(900px) translateX(26px) rotateY(-8deg); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes wf3d-swipe-prev {
+  from { opacity: 0; transform: perspective(900px) translateX(-26px) rotateY(8deg); }
+  to   { opacity: 1; transform: none; }
+}
+
+.wf3d-ripple-ring {
+  position: absolute; left: 18px; top: 50%; width: 44px; height: 44px; margin-top: -22px;
+  border-radius: 50%; border: 2px solid rgba(103,232,210,.55); pointer-events: none;
+  animation: wf3d-water-ripple .55s ease-out forwards;
+}
+@keyframes wf3d-water-ripple {
+  from { transform: scale(.4); opacity: .9; }
+  to   { transform: scale(2.8); opacity: 0; }
+}
+
+.wf3d-swipe-icon {
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; flex-shrink: 0;
+  color: var(--primary); background: rgba(103,232,210,.14); border: 1px solid rgba(103,232,210,.3);
+  box-shadow: 0 0 20px rgba(103,232,210,.18);
+}
+.wf3d-swipe-icon.tone-amber, .wf3d-step.tone-amber .wf3d-step-icon { color: #ffbe5c; background: rgba(255,153,0,.14); border-color: rgba(255,153,0,.32); }
+.wf3d-swipe-icon.tone-blue, .wf3d-step.tone-blue .wf3d-step-icon { color: #8fb0ff; background: rgba(124,156,255,.14); border-color: rgba(124,156,255,.32); }
+.wf3d-swipe-icon.tone-violet, .wf3d-step.tone-violet .wf3d-step-icon { color: var(--secondary); background: rgba(167,139,250,.14); border-color: rgba(167,139,250,.32); }
+.wf3d-swipe-icon.tone-pink, .wf3d-step.tone-pink .wf3d-step-icon { color: var(--pink); background: rgba(244,122,182,.14); border-color: rgba(244,122,182,.32); }
+
+.wf3d-swipe-copy { flex: 1; min-width: 0; }
+.wf3d-swipe-copy h4 { margin: 2px 0 3px; font-size: .96rem; font-weight: 700; }
+.wf3d-swipe-copy p { margin: 0; font-size: .76rem; color: var(--text-soft); line-height: 1.45; }
+
+.wf3d-swipe-dots { display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
+.wf3d-dot {
+  width: 8px; height: 8px; padding: 0; border-radius: 999px; border: 0; cursor: pointer;
+  background: rgba(103,232,210,.22); transition: width .2s, background .2s;
+}
+.wf3d-dot.is-active { width: 20px; background: var(--primary); box-shadow: 0 0 10px rgba(103,232,210,.55); }
+
+@media (max-width: 680px) {
+  .wf3d-swipe-card { flex-wrap: wrap; }
+  .wf3d-swipe-dots { width: 100%; justify-content: center; }
+}

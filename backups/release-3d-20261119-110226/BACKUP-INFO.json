@@ -1,0 +1,42 @@
+{
+  "createdAt": "2026-11-19T11:02:26.178Z",
+  "backup": "/home/rohan/nexora-backups/pre3d-20261118-130424",
+  "backupManifest": {
+    "entries": 92,
+    "checked": 91,
+    "skipped": [
+      "./SHA256SUMS"
+    ],
+    "ok": true,
+    "strict": true
+  },
+  "liveEntry": {
+    "js": "assets/index-DmxHjaOc.js",
+    "css": "assets/index-BM-B-gH6.css"
+  },
+  "liveSource": "https://d2vi9rrz7c2cd8.cloudfront.net/",
+  "backupSiteEntry": {
+    "js": "assets/index-DmxHjaOc.js",
+    "css": "assets/index-BM-B-gH6.css"
+  },
+  "assemblySiteEntry": {
+    "js": "assets/index-DmxHjaOc.js",
+    "css": "assets/index-BM-B-gH6.css"
+  },
+  "siteBucket": "nexorastack-sitebucket397a1860-pprzi4iw0dru",
+  "lambdaAssets": {
+    "api": "628436fd6d084b3fe0f981693e1ee1a27df7d335fe10428a9b9123720b159c07",
+    "worker": "1383604227b0b49d9594c365a62c7db56a893fdb2fc8b9c4e50e8201b072972c"
+  },
+  "infraCdkOutMatchesBackup": true,
+  "localDistEntry": {
+    "js": "assets/index-DBF8Qd9H.js",
+    "css": "assets/index-Dje7M96N.css",
+    "live": false
+  },
+  "cdkStacks": [
+    "NexoraStack"
+  ],
+  "cdkCli": "2.1148.1",
+  "node": "v24.21.0"
+}
